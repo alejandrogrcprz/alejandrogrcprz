@@ -7,6 +7,7 @@ Soy estudiante de Ingeniería Informática. Actualmente estoy enfocado en el des
 ### 💻 Mi Enfoque Actual
 
 * 🎓 Cursando el Grado en Ingeniería Informática.
-* 🌱 Actualmente trabajando con **Java** y **C++** como mis lenguajes principales.
+* 🌱 Trabajando con **Java** y **C++** como mis lenguajes principales.
+* 💎 ¡Viendo **Ruby** por primera vez y explorando sus fundamentos!
 * 🚀 Me apasiona la resolución de problemas complejos y la arquitectura de software.
 * 🛠️ Siempre buscando mejorar mis habilidades en el desarrollo de aplicaciones robustas.
